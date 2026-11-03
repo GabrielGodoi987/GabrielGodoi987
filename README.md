@@ -1,68 +1,134 @@
 # Hi, I'm Gabriel Godoi 👋
 
 ### Junior Backend Developer | Node.js · TypeScript · NestJS
+**APIs, business integrations, and a growing focus on software architecture.**
 
-📍 São Paulo, Brazil
+📍 São Paulo, Brazil · Fluent English · Native Portuguese
 
-I build backend APIs and integrations, focusing on clear business rules, maintainable code, and reliable data flows.
-
-Currently working as a **Junior Backend Developer at Venturus** with **TypeScript and NestJS**, while studying software development at **FATEC**.
-
-I'm passionate about **software architecture, event-driven systems, and Domain-Driven Design**. Here, I turn what I learn into projects, experiments, and practical implementations.
-
-[LinkedIn](https://www.linkedin.com/in/gabriel-godoi-120770297/) · [Email](mailto:gabrielfrancogodoi@gmail.com) · [LeetCode](https://leetcode.com/u/GabrielGodoi390/)
+[💼 Let's connect on LinkedIn](https://www.linkedin.com/in/gabriel-godoi-120770297/) · [📬 Contact me](mailto:gabrielfrancogodoi@gmail.com)
 
 ---
 
-## 🛠️ Technologies & Tools
+## 👨‍💻 About Me
+
+I'm a **Junior Backend Developer at Venturus**, working with **Node.js, TypeScript, and NestJS** on backend services and integrations involving **SAP and manufacturing execution systems (MES)**.
+
+I enjoy understanding how a business works and translating its rules into APIs, integrations, and maintainable software. I'm particularly interested in the challenges behind backend development: data consistency, asynchronous processing, access control, and communication between systems.
+
+I'm completing my degree in **Multiplatform Software Development at FATEC**, with graduation expected in **December 2026**.
+
+Outside work, I build projects and study **software architecture, Domain-Driven Design, event-driven systems, and AI integrations**. I use this GitHub to practice those concepts, strengthen my fundamentals, and document what I learn.
+
+## 💼 What I Bring to a Team
+
+- **Professional backend experience:** developing with TypeScript and NestJS in a business integration environment.
+- **Business-focused thinking:** understanding workflows, modeling rules, and defining clear responsibilities.
+- **Hands-on project development:** working across APIs, persistence, background processing, and deployment.
+- **Attention to quality:** studying and applying automated testing, input validation, authentication, and authorization.
+- **English communication:** fluent English for technical discussions, documentation, and international collaboration.
+
+## 🛠️ Technical Toolkit
+
+My main professional stack is **Node.js, TypeScript, and NestJS**. The technologies below also include tools used or explored in personal projects and practical studies.
 
 | Area | Technologies |
 | --- | --- |
-| Main backend stack | TypeScript · JavaScript · Node.js · NestJS · Express.js |
-| Additional backend technologies | Python · FastAPI · Java · Spring Boot |
-| Databases & persistence | PostgreSQL · MongoDB · SQL · Prisma · TypeORM |
-| Messaging & background jobs | BullMQ · Redis · RabbitMQ · Kafka |
-| Infrastructure & delivery | Docker · Docker Compose · Git · GitHub Actions · CI/CD |
-| Testing | Jest · Unit, integration & end-to-end testing |
-| Frontend | React · Next.js · Tailwind CSS |
+| **Backend** | Node.js · TypeScript · JavaScript · NestJS · Express.js |
+| **Additional backend development** | Python · FastAPI · Java · Spring Boot |
+| **Databases & persistence** | PostgreSQL · SQL · MongoDB · Prisma · TypeORM |
+| **Messaging & background processing** | BullMQ · Redis · RabbitMQ · Kafka |
+| **Testing** | Jest · Supertest · Unit, integration & end-to-end testing |
+| **Infrastructure & delivery** | Docker · Docker Compose · GitHub Actions · Azure · Nginx |
+| **Frontend** | React · Next.js · Tailwind CSS |
+| **AI integrations & studies** | RAG · Azure AI Search · MCP |
 
-My professional focus is **Node.js, TypeScript, and NestJS**. The broader stack also reflects personal projects and ongoing studies.
+## 🚀 Projects & Engineering Practice
 
-## 🏗️ Software Architecture & Design
+### VivaWatch — Academic Capstone Project
 
-Topics I study and practice through backend projects:
+A project connecting a **Wear OS application and a web platform** for monitoring health-related readings and alerts.
 
-- **Domain-Driven Design (DDD)** — bounded contexts, aggregates, business invariants, and domain events.
-- **Event-Driven Architecture (EDA)** — asynchronous communication, messaging, queues, and pub/sub.
-- **Event Sourcing** — persisting events as the source of truth and rebuilding state through event replay.
-- **CQRS** — separating command and query responsibilities and exploring read models.
-- **Clean & Hexagonal Architecture** — keeping business rules independent of frameworks and infrastructure.
-- **Reliable message processing** — idempotency, retries, dead-letter queues, and the transactional outbox pattern.
-- **Software design** — SOLID, design patterns, modular monoliths, and distributed systems trade-offs.
+The project involves heart rate, oxygen saturation, and fall-related notifications, bringing together device data, backend services, and a web interface.
 
-My goal is to understand **when a pattern helps, what complexity it introduces, and how to test its behavior**.
+**Technologies:** NestJS · Next.js · TypeScript · Wear OS  
+**Focus:** integrating devices and applications, handling monitoring data, and organizing notification workflows.
 
-## 🚀 Projects & Practical Studies
+### FitZap — Personal Product Project
 
-| Project | Focus |
+A WhatsApp-based project exploring conversational AI for fitness and nutrition workflows.
+
+**Focus:** backend integrations, conversational flows, and AI-assisted automation.
+
+### Inventory Reservation Management
+
+A backend challenge focused on a concrete problem: **preventing concurrent requests from reserving more stock than is available**.
+
+Started as a live-coding challenge and continued as a practical study of transactions, atomic operations, concurrency, and service boundaries.
+
+[Explore the repository →](https://github.com/GabrielGodoi987/inventory-management-challenge)
+
+### Finance API
+
+A personal project exploring backend development in a financial domain.
+
+Part of my broader interest in **financial systems**, where business rules, consistency, and reliable processing matter.
+
+[Explore the repository →](https://github.com/GabrielGodoi987/finance-api)
+
+### Engineering Fundamentals
+
+I also maintain repositories dedicated to strengthening the foundations behind application development:
+
+- [Authentication & Authorization](https://github.com/GabrielGodoi987/authentication-authorization-studies)
+- [Layered Architecture](https://github.com/GabrielGodoi987/layered-architecture-example)
+- [Design Patterns](https://github.com/GabrielGodoi987/design-patterns)
+- [Data Structures & Algorithms](https://github.com/GabrielGodoi987/DataStructure-Algorithms)
+
+## 🏗️ Architecture & Reliability
+
+These are areas I actively study and practice through projects:
+
+| Topic | What I'm Exploring |
 | --- | --- |
-| [Inventory Reservation Management](https://github.com/GabrielGodoi987/inventory-management-challenge) | Inventory reservations, concurrency, atomic operations, and transactional consistency. Started as a live-coding challenge and expanded into further architecture studies. |
-| [Authentication & Authorization](https://github.com/GabrielGodoi987/authentication-authorization-studies) | Practical studies of authentication, authorization, and API access control. |
-| [Layered Architecture](https://github.com/GabrielGodoi987/layered-architecture-example) | Layered architecture and separation of responsibilities. |
-| [Design Patterns](https://github.com/GabrielGodoi987/design-patterns) | Software design patterns and object-oriented programming practice. |
-| [Data Structures & Algorithms](https://github.com/GabrielGodoi987/DataStructure-Algorithms) | Data structures, algorithms, and problem-solving fundamentals. |
+| **Domain-Driven Design — DDD** | Bounded contexts, aggregates, business invariants, and domain events. |
+| **Event-Driven Architecture — EDA** | Queues, pub/sub, asynchronous workflows, and communication between services. |
+| **Event Sourcing** | Storing domain events as the source of truth and rebuilding state through replay. |
+| **CQRS** | Separating command and query responsibilities and designing read models. |
+| **Clean & Hexagonal Architecture** | Keeping business rules independent of frameworks and infrastructure. |
+| **Reliable processing** | Idempotency, retries, dead-letter queues, and the transactional outbox pattern. |
+| **System design** | Modular monoliths, service boundaries, and the trade-offs of distributed systems. |
 
-## 📚 Currently Exploring
+I care about understanding **why an approach fits a problem**, how it behaves when something fails, and how to verify it through tests.
 
-- Event-driven backends with explicit business rules and testable boundaries.
-- **DDD, Event Sourcing, CQRS**, and reliable messaging.
-- API security, authentication, authorization, and automated testing.
-- AI integrations with **Retrieval-Augmented Generation (RAG)** and **Model Context Protocol (MCP)**.
-- Backend development with **Python / FastAPI** and **Java / Spring Boot**.
+## 🔐 Security & API Quality
 
-## 🤝 Let's Connect
+Security is part of my ongoing backend development practice and studies:
 
-I'm interested in backend opportunities and conversations about APIs, integrations, automation, and software architecture.
+- Authentication with **JWT** and refresh-token flows.
+- Authorization with **roles, permissions, and RBAC**.
+- Server-side validation and protection of business operations.
+- API security fundamentals, including **OWASP**, **XSS**, and **CSRF**.
+- Automated tests for business rules and application behavior.
 
-💼 [LinkedIn](https://www.linkedin.com/in/gabriel-godoi-120770297/)  
-📬 [gabrielfrancogodoi@gmail.com](mailto:gabrielfrancogodoi@gmail.com)
+## 📚 Current Learning Focus
+
+- Deepening my knowledge of **SQL, transactions, and concurrency**.
+- Building more reliable **event-driven applications**.
+- Practicing **DDD, Event Sourcing, and CQRS**.
+- Exploring **RAG with Azure AI Search** and **MCP integrations**.
+- Expanding my backend experience with **Java / Spring Boot** and **Python / FastAPI**.
+
+## 🤝 Let's Talk
+
+I'm open to conversations about **backend development opportunities**, particularly involving **Node.js, TypeScript, NestJS, APIs, and integrations**.
+
+I'm also interested in financial technology and teams where I can contribute while growing through code reviews, technical collaboration, and real engineering challenges.
+
+**Based in São Paulo, Brazil · Fluent English**
+
+💼 **LinkedIn:** [Gabriel Godoi](https://www.linkedin.com/in/gabriel-godoi-120770297/)  
+📬 **Email:** [gabrielfrancogodoi@gmail.com](mailto:gabrielfrancogodoi@gmail.com)
+
+---
+
+[LeetCode](https://leetcode.com/u/GabrielGodoi390/) · [Codewars](https://www.codewars.com/users/GabrielGodoi987)
