@@ -1,96 +1,68 @@
 # Hi, I'm Gabriel Godoi 👋
 
-**Backend Developer & Software Architect (in progress)** — São Paulo, Brazil 🇧🇷
+### Junior Backend Developer | Node.js · TypeScript · NestJS
 
-I'm a backend developer with a strong focus on **software architecture, authorization models, and application security**. I care about building systems that are secure, maintainable, and designed to scale — not just code that works today.
+📍 São Paulo, Brazil
 
-- 🎓 Studying **Multiplatform Software Development** at FATEC Itaquera
-- 💼 ~1.5 years of professional backend experience
-- 🏗️ Deep, ongoing specialization in **authorization models** (RBAC, ACL, DAC, MAC, ABAC) and **cybersecurity**
-- 🎯 Working toward senior backend / software architect roles, with longer-term entrepreneurial and international-market goals
-- 📚 I document everything I learn in structured Notion notes — with the long-term goal of mentoring other developers
-- 🔭 Currently expanding into **Java + Spring Boot** as a second backend language
+I build backend APIs and integrations, focusing on clear business rules, maintainable code, and reliable data flows.
 
----
+Currently working as a **Junior Backend Developer at Venturus** with **TypeScript and NestJS**, while studying software development at **FATEC**.
 
-## 🛠️ Tech Stack
+I'm passionate about **software architecture, event-driven systems, and Domain-Driven Design**. Here, I turn what I learn into projects, experiments, and practical implementations.
 
-**Languages**
-`TypeScript` `JavaScript` `Java` `PHP` `Python` `C`
-
-**Backend Frameworks**
-`NestJS` `Spring Boot`
-
-**Frontend**
-`React` `Vue.js` `Next.js` `Tailwind CSS` `shadcn/ui` `TanStack Query`
-
-**Messaging & Async Processing**
-`BullMQ` `RabbitMQ` `Kafka` `Redis Pub/Sub`
-
-**Databases**
-`MongoDB` (relational databases as well, in transaction-heavy service design)
-
-**Testing**
-`Jest`
-
-**Tooling & Platforms**
-`Docker` `Git` `GitHub` `Notion` `GitBook`
+[LinkedIn](https://www.linkedin.com/in/gabriel-godoi-120770297/) · [Email](mailto:gabrielfrancogodoi@gmail.com) · [LeetCode](https://leetcode.com/u/GabrielGodoi390/)
 
 ---
 
-## 🏛️ Architecture & Design
+## 🛠️ Technologies & Tools
 
-I build backend systems around solid architectural foundations rather than just shipping features:
+| Area | Technologies |
+| --- | --- |
+| Main backend stack | TypeScript · JavaScript · Node.js · NestJS · Express.js |
+| Additional backend technologies | Python · FastAPI · Java · Spring Boot |
+| Databases & persistence | PostgreSQL · MongoDB · SQL · Prisma · TypeORM |
+| Messaging & background jobs | BullMQ · Redis · RabbitMQ · Kafka |
+| Infrastructure & delivery | Docker · Docker Compose · Git · GitHub Actions · CI/CD |
+| Testing | Jest · Unit, integration & end-to-end testing |
+| Frontend | React · Next.js · Tailwind CSS |
 
-- **Domain-Driven Design (DDD)** — aggregates, bounded contexts, domain events
-- **Clean Architecture**
-- **Event-Driven Architecture** — EventBus abstractions, Saga-style orchestration, pub/sub and point-to-point queue models
-- **SOLID principles** and classic **design patterns** (Builder, Specification, and others), studied alongside OOP cohesion and software quality standards (ISO/IEC 25010)
-- **Micro Frontends** with Module Federation
+My professional focus is **Node.js, TypeScript, and NestJS**. The broader stack also reflects personal projects and ongoing studies.
 
----
+## 🏗️ Software Architecture & Design
 
-## 🔐 Security & Authorization
+Topics I study and practice through backend projects:
 
-Authorization and secure-by-design backend development are my main specialization:
+- **Domain-Driven Design (DDD)** — bounded contexts, aggregates, business invariants, and domain events.
+- **Event-Driven Architecture (EDA)** — asynchronous communication, messaging, queues, and pub/sub.
+- **Event Sourcing** — persisting events as the source of truth and rebuilding state through event replay.
+- **CQRS** — separating command and query responsibilities and exploring read models.
+- **Clean & Hexagonal Architecture** — keeping business rules independent of frameworks and infrastructure.
+- **Reliable message processing** — idempotency, retries, dead-letter queues, and the transactional outbox pattern.
+- **Software design** — SOLID, design patterns, modular monoliths, and distributed systems trade-offs.
 
-- Authorization models: **RBAC, ACL, DAC, MAC, ABAC** — including a hands-on "RBAC with permission override" (grant/revoke) implementation using NestJS guards and decorators
-- Self-built cybersecurity curriculum covering the **OWASP Top 10**, API security, and NestJS-specific secure patterns
-- Ethical pentesting practice with **Burp Suite** and **HackTheBox**
+My goal is to understand **when a pattern helps, what complexity it introduces, and how to test its behavior**.
 
----
+## 🚀 Projects & Practical Studies
 
-## 🚀 Featured Projects
+| Project | Focus |
+| --- | --- |
+| [Inventory Reservation Management](https://github.com/GabrielGodoi987/inventory-management-challenge) | Inventory reservations, concurrency, atomic operations, and transactional consistency. Started as a live-coding challenge and expanded into further architecture studies. |
+| [Authentication & Authorization](https://github.com/GabrielGodoi987/authentication-authorization-studies) | Practical studies of authentication, authorization, and API access control. |
+| [Layered Architecture](https://github.com/GabrielGodoi987/layered-architecture-example) | Layered architecture and separation of responsibilities. |
+| [Design Patterns](https://github.com/GabrielGodoi987/design-patterns) | Software design patterns and object-oriented programming practice. |
+| [Data Structures & Algorithms](https://github.com/GabrielGodoi987/DataStructure-Algorithms) | Data structures, algorithms, and problem-solving fundamentals. |
 
-| Project | Description | Stack |
-|---|---|---|
-| **VivaWatch** | Elderly health monitoring platform (portfolio anchor / potential product) | NestJS, TypeScript |
-| **FitZap** | WhatsApp AI agent for personal trainers | NestJS, BullMQ, OpenAI |
-| **Finance API** | Financial domain modeling (orders, holdings, wallet lifecycle) with a full frontend | NestJS, React, Tailwind, shadcn/ui, TanStack Query |
-| **Subscription Service** | Subscription management service with PIX Automatic webhook handling and end-to-end tests | NestJS |
-| **Autentique Integration** | E-signature API integration | NestJS |
-| **authentication-authorization-studies** | Applied studies on auth & authorization patterns | TypeScript |
-| **spring-boot-mongoDB** | Spring Boot + MongoDB study project | Java |
-| **backend-products** | Library management backend | PHP |
-| **DataStructure-Algorithms** | Data structures & algorithms practice | C |
-| **CodePilot** | Developer tooling project | TypeScript |
+## 📚 Currently Exploring
 
----
+- Event-driven backends with explicit business rules and testable boundaries.
+- **DDD, Event Sourcing, CQRS**, and reliable messaging.
+- API security, authentication, authorization, and automated testing.
+- AI integrations with **Retrieval-Augmented Generation (RAG)** and **Model Context Protocol (MCP)**.
+- Backend development with **Python / FastAPI** and **Java / Spring Boot**.
 
-## 📈 Currently Learning / Building
+## 🤝 Let's Connect
 
-- Deepening **message-driven architecture** across BullMQ, RabbitMQ, Kafka, and Redis Pub/Sub
-- Structured **Java + Spring Boot roadmap** (domain modeling → multi-tenant authorization → event-driven order management → security hardening)
-- Ongoing cybersecurity curriculum and secure-backend practices
+I'm interested in backend opportunities and conversations about APIs, integrations, automation, and software architecture.
 
----
-
-## 🌐 Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-godoi-120770297/)
-- 💻 [LeetCode](https://leetcode.com/u/GabrielGodoi390/)
-- 🥋 [Codewars](https://www.codewars.com/users/GabrielGodoi987)
-
----
-
-*"An architect thinks in systems, not just in code."*
+💼 [LinkedIn](https://www.linkedin.com/in/gabriel-godoi-120770297/)  
+📬 [gabrielfrancogodoi@gmail.com](mailto:gabrielfrancogodoi@gmail.com)
